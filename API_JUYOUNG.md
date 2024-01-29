@@ -1,0 +1,1 @@
+API 설계문서 링크 : https://app.gitbook.com/o/BD6Eyf67yE7jzY9nen01/c/bDYdEKVc3O8g1tip6ec4
