@@ -1,6 +1,8 @@
 ## 001. 유즈케이스
-### 사용자
+### 사용자 인증
 - 소셜 로그인 (최초 로그인 사용자 정보 저장)
+
+### 사용자 프로필
 - 사용자 닉네임 관리
 
 ### 집밥 레시피
@@ -13,10 +15,12 @@
 - 레시피 댓글 남기기
 
 ## 002. API
-### 사용자
-- 소셜 로그인 (Refresh Token 발급) `GET /api/v1/oauth/login/{socialId}`
+### 사용자 인증
+- OAuth2 소셜 로그인 (Refresh Token 발급) `GET /api/v1/oauth/login/{socialId}`
 - 소셜 로그아웃 (Access/Refresh Token 만료) `GET /api/v1/oauth/logout`
 - Access Token 재발급 `POST /api/v1/oauth/token`
+
+### 사용자 프로필
 - 사용자 프로필 조회 `GET /api/v1/users/{userId}`
 - 사용자 닉네임 변경 `PUT /api/v1/users/{userId}/nickname`
 
